@@ -582,6 +582,9 @@ main {
   }
 }
 .card {
+  /* Grid so the row height reaches the face and the body: a stretched card
+     must not leave dead space under its buttons. */
+  display: grid;
   background: linear-gradient(180deg, rgb(31 26 40 / 0.92), var(--basalt));
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -684,7 +687,6 @@ main {
   background: transparent;
   border: 0;
   perspective: 1200px;
-  display: grid;
 
   &:hover,
   &:focus-within {
@@ -695,6 +697,9 @@ main {
 .card-inner {
   position: relative;
   display: grid;
+  /* One full-height row, so front and back both stretch to the card. */
+  grid-template-rows: 1fr;
+  height: 100%;
   transform-style: preserve-3d;
   transition: transform 0.65s cubic-bezier(0.3, 0.9, 0.3, 1);
 }
