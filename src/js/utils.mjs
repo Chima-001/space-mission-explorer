@@ -169,7 +169,7 @@ const footerTemplate = () => `
     <div class="footer-left">
       <a href="${withBase("attributions/")}">Attributions and sources</a>
       <a href="mailto:spacemissionexplorer@space.com">spacemissionexplorer@space.com</a>
-      <a href="https://youtube.com" target="_blank" rel="noopener">Project video</a>
+      <a href="https://youtu.be/zYdrHc1ghrU" target="_blank" rel="noopener">Project video</a>
     </div>
     <div class="social-links">
       <a href="https://github.com/Chima-001" aria-label="GitHub" target="_blank" rel="noopener">${socialIcon.github}</a>
